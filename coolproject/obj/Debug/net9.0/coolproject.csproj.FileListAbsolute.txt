@@ -1,0 +1,14 @@
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/bin/Debug/net9.0/coolproject
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/bin/Debug/net9.0/coolproject.deps.json
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/bin/Debug/net9.0/coolproject.runtimeconfig.json
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/bin/Debug/net9.0/coolproject.dll
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/bin/Debug/net9.0/coolproject.pdb
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/obj/Debug/net9.0/coolproject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/obj/Debug/net9.0/coolproject.AssemblyInfoInputs.cache
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/obj/Debug/net9.0/coolproject.AssemblyInfo.cs
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/obj/Debug/net9.0/coolproject.csproj.CoreCompileInputs.cache
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/obj/Debug/net9.0/coolproject.dll
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/obj/Debug/net9.0/refint/coolproject.dll
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/obj/Debug/net9.0/coolproject.pdb
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/obj/Debug/net9.0/coolproject.genruntimeconfig.cache
+/Users/ignaciodiaz/Documents/proyectos/proyectos-.net/coolproject/obj/Debug/net9.0/ref/coolproject.dll
